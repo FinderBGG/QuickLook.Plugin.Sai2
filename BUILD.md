@@ -20,6 +20,12 @@ The default QuickLook directory is `$env:LOCALAPPDATA\Programs\QuickLook`. To us
 
 The package is written to `release\QuickLook.Plugin.Sai2-1.2.0.qlplugin`. It contains the viewer DLL, plugin metadata, the x64 SaiThumbs provider and [third-party notices](THIRD-PARTY-NOTICES.txt). QuickLook supplies its own copy of QuickLook.Common.
 
+## Publish through GitHub Actions
+
+The [release workflow](.github/workflows/release.yml) compiles the tagged source on Windows, runs the generated test suite against the official QuickLook 4.5.0 portable runtime, and verifies the package. A second job downloads that exact artifact, validates its SHA-256, creates a GitHub Release and checks the downloaded asset again.
+
+For a new version, update the assembly, metadata, build script, tests and download links. Add bilingual notes at `.github/releases/vX.Y.Z.md` before pushing the matching `vX.Y.Z` tag. For an existing unpublished tag, choose **Actions → Build and publish plugin → Run workflow** on `main` and enter the tag. Manual runs also compile the tagged source. Release notes come from the revision containing the workflow.
+
 ## Run the tests
 
 ```powershell
