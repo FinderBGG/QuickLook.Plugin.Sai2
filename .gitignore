@@ -1,0 +1,14 @@
+/bin/
+/release/
+/fixture/
+/logs/
+/tests/inputs.csv
+*.qlplugin
+*.sai
+*.sai2
+*.png
+*.pdb
+*.user
+*.suo
+.vs/
+__pycache__/
