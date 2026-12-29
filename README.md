@@ -40,7 +40,9 @@
 
 ## 致谢
 
-特别感谢 [Wunkolo](https://github.com/Wunkolo) 开发并开源 [SaiThumbs](https://github.com/Wunkolo/SaiThumbs) 和 [libsai](https://github.com/Wunkolo/libsai)。本插件使用 SaiThumbs 读取 SAI2 快速缩略图，并在无法读取完整合成图时尝试显示缩略图。组件随插件提供，无需单独安装或注册。
+特别感谢 [Wunkolo](https://github.com/Wunkolo) 开发并开源 [SaiThumbs](https://github.com/Wunkolo/SaiThumbs) 和 [libsai](https://github.com/Wunkolo/libsai)。本插件内置了 SaiThumbs 组件，用于快速读取 SAI2 缩略图，并在无法读取完整合成图时尝试显示缩略图。使用 QuickLook 的空格预览功能无需额外安装。
+
+**想在文件夹里一眼找到画稿？** 推荐从作者的 itch.io 页面[下载并安装 SaiThumbs](https://wunkolo.itch.io/saithumbs)。这款免费的 Windows 扩展能让文件资源管理器直接显示 `.sai` 和 `.sai2` 文件的缩略图。使用 Windows x64 时，请选择 `SaiThumbs-x64.zip`，按下载页的说明安装。
 
 感谢 [QuickLook](https://github.com/QL-Win/QuickLook) 团队提供 Windows 文件预览工具。
 

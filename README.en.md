@@ -40,7 +40,9 @@ The plugin starts in Simplified Chinese on Chinese-language systems and English 
 
 ## Thanks
 
-Special thanks to [Wunkolo](https://github.com/Wunkolo) for creating and sharing [SaiThumbs](https://github.com/Wunkolo/SaiThumbs) and [libsai](https://github.com/Wunkolo/libsai). SaiThumbs provides quick SAI2 thumbnails and helps display a preview when the full composite is unavailable. The plugin includes the component and uses it without registering a Windows shell extension.
+Special thanks to [Wunkolo](https://github.com/Wunkolo) for creating and sharing [SaiThumbs](https://github.com/Wunkolo/SaiThumbs) and [libsai](https://github.com/Wunkolo/libsai). This plugin includes SaiThumbs to load SAI2 thumbnails quickly and show a thumbnail when the full composite is unavailable. You can press <kbd>Space</kbd> to preview drawings in QuickLook without installing anything else.
+
+**Want to spot your drawings at a glance?** We recommend [downloading and installing SaiThumbs](https://wunkolo.itch.io/saithumbs) from Wunkolo’s itch.io page. This free Windows extension shows thumbnails for `.sai` and `.sai2` files directly in File Explorer. On Windows x64, choose `SaiThumbs-x64.zip` and follow the installation instructions on the download page.
 
 Thank you to the [QuickLook](https://github.com/QL-Win/QuickLook) team for bringing quick file previews to Windows.
 
